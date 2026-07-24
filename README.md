@@ -1,6 +1,10 @@
-# NES Emulator
+# 6502 Emulator
 
-An emulator for the [Nintendo Entertainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) written in C.
+An emulator for the [Ricoh 2A03](https://en.wikipedia.org/wiki/Ricoh_2A03) microprocessor used in the [Nintendo Entertainment System](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System).
+
+At its core, the 2A03 is a derivative of the [MOS Technology 6502](https://en.wikipedia.org/wiki/MOS_Technology_6502) which disables binary-coded decimal mode. While there are some other differences, this emulator focuses on the CPU only.
+
+Note that this C rewrite corrects some inaccuracies present in the [old Zig version](https://github.com/Oppenjaimer/6502-emulator/tree/legacy-zig). It also features a bus both the CPU and the RAM are connected to, as this was supposed to grow into a full-blown NES emulator.
 
 ## References
 
